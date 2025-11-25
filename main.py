@@ -4,7 +4,9 @@ import PyPDF2
 from pptx import Presentation
 import json
 import time
-
+#modify code
+#secreenshot of conflict resolution
+#screenshot of merged PR
 def extract_text_from_pdf(file):
     """Extracts text from an uploaded PDF file."""
     try:
